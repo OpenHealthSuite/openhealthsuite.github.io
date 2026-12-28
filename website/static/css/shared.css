@@ -43,7 +43,7 @@ h1, h2, h3, h4, h5 {
 
 .footer {
   display: flex;
-  position:absolute;
+  flex-direction: column;
   bottom: 0;
   width: 100%;
   align-items: center;
